@@ -47,10 +47,3 @@ class ModelLoader(BaseModel):
                 "OPENAI_API_KEY is missing. Add it to the project .env file and restart the API."
             )
         return ChatOpenAI(model=model_name, api_key=api_key)
-import os
-from dotenv import load_dotenv
-from typing import Literal, Optional, Any
-from pydantic import BaseModel, Field
-from utils.config_loader import load_config
-from langchain_groq import ChatGroq
-    
